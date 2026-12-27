@@ -1,0 +1,42 @@
+{
+  "event": "🎹 FAMILY CITY CHAPEL\nDINNER & AWARDS NIGHT",
+  "minutes_per_song": 4,
+  "sessions": [
+    {
+      "style": "Ghanaian Jazz Waltz",
+      "time": "3/4",
+      "songs": [
+        ["Oduyefo", "F"],
+        ["Mo Nda Nase", "F"],
+        ["Gyatabruwaa (Mehyira Awurade D'Anina)", "F"],
+        ["Mo Nto Nnom Ma Asafo Yehowa", "B♭"],
+        ["Asafo Yehowa Sore", "B♭"],
+        ["Asafo Yehowa Di Hene", "B♭"]
+      ]
+    },
+    {
+      "style": "Gospel Funk",
+      "time": "4/4",
+      "songs": [
+        ["Every Praise", "B♭"],
+        ["How Great Is Our God", "B♭"],
+        ["Friend of God", "B♭"],
+        ["The Glory — Uche Agu", "E♭"],
+        ["Open the Eyes of My Heart", "E♭"],
+        ["Victory Is My Name — Sinach ft. Israel Houghton", "E♭"]
+      ]
+    },
+    {
+      "style": "Reggae Jazz",
+      "time": "4/4",
+      "songs": [
+        ["Thank You Lord", "F"],
+        ["Lord, I Lift Your Name on High", "F"],
+        ["Trading My Sorrows", "F"],
+        ["My Redeemer Lives", "F"],
+        ["Days of Elijah", "F"],
+        ["See You Highly Lifted Up", "F"]
+      ]
+    }
+  ]
+}

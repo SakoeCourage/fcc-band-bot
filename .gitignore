@@ -1,0 +1,8 @@
+.env
+.venv/
+state.json*
+__pycache__/
+.bot.lock
+.DS_Store
+band-bot*.zip
+.dokploy.env
